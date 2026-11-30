@@ -21,11 +21,7 @@
   /* Known long-term-support Ubuntu series. Used only for the "LTS share"
    * indicator; unknown series are treated as non-LTS. Extend as new LTS
    * releases ship. */
-  const LTS_SERIES = {
-    jammy: "22.04 LTS",
-    noble: "24.04 LTS",
-    resolute: "26.04 LTS",
-  };
+  const LTS_SERIES = { jammy: "22.04 LTS", noble: "24.04 LTS" };
 
   /* Package types counted as "runtime only" (deployment targets) when deriving
    * the SDK:runtime developer-intent ratio. */
